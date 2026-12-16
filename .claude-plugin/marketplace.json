@@ -1,0 +1,15 @@
+{
+  "name": "stasheet",
+  "description": "The official Stasheet plugin: typed sheets every AI app can read and write.",
+  "owner": {
+    "name": "Janrau Beray",
+    "url": "https://stasheet.com"
+  },
+  "plugins": [
+    {
+      "name": "stasheet",
+      "source": "./",
+      "description": "Typed sheets your AI apps read and write: clients, invoices, projects, habits. Tell Claude once and every AI you use can read it. Every change is logged and can be undone."
+    }
+  ]
+}

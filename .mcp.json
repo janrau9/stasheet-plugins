@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stasheet": {
+      "type": "http",
+      "url": "https://app.stasheet.com/mcp"
+    }
+  }
+}
