@@ -1,6 +1,6 @@
 {
   "name": "stasheet",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Typed sheets your AI apps read and write: clients, invoices, projects, habits. Tell Claude once and every AI you use can read it. Every change is logged and can be undone.",
   "author": {
     "name": "Janrau Beray",

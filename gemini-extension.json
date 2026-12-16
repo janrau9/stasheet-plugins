@@ -1,11 +1,11 @@
 {
   "name": "stasheet",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Typed sheets your AI apps read and write, with every change logged and undoable.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "stasheet": {
-      "httpUrl": "https://app.stasheet.com/mcp"
+      "httpUrl": "https://mcp.stasheet.com/mcp"
     }
   }
 }

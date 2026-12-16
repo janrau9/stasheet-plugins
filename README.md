@@ -2,7 +2,7 @@
 
 [Stasheet](https://stasheet.com) gives your AI apps typed sheets they can read and write: clients, invoices, projects, habits, reading lists. Tell Claude once, ask ChatGPT or Gemini later, and undo any change from the Activity tab.
 
-This repo is the official plugin. It connects your AI app to Stasheet's server at `https://app.stasheet.com/mcp` and adds skills that teach it to use your sheets well:
+This repo is the official plugin. It connects your AI app to Stasheet's server at `https://mcp.stasheet.com/mcp` and adds skills that teach it to use your sheets well:
 
 | Skill | What it does |
 |---|---|
@@ -26,7 +26,7 @@ You need a Stasheet account: [start free](https://stasheet.com/start). The first
 gemini extensions install https://github.com/janrau9/stasheet-plugins
 ```
 
-**Any MCP client:** add a remote server with the URL `https://app.stasheet.com/mcp`.
+**Any MCP client:** add a remote server with the URL `https://mcp.stasheet.com/mcp`.
 
 ## Privacy and support
 

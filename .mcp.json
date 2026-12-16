@@ -2,7 +2,7 @@
   "mcpServers": {
     "stasheet": {
       "type": "http",
-      "url": "https://app.stasheet.com/mcp"
+      "url": "https://mcp.stasheet.com/mcp"
     }
   }
 }
